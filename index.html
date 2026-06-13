@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajabboyev Asilbek | Web Dasturchi</title>
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- AOS animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="menu-toggle-btn" id="menuToggleBtn"><i class="bi bi-list"></i> Menu</button>
+
+<!-- Sidebar -->
+<header class="header" id="sidebar">
+  <div class="header-container">
+    <nav class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house-door"></i> Bosh sahifa</a></li>
+        <li><a href="#about"><i class="bi bi-person"></i> Men haqimda</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text"></i> Rezyume</a></li>
+        <li><a href="#portfolio"><i class="bi bi-grid-3x3-gap-fill"></i> Loyihalar</a></li>
+        <li><a href="#services"><i class="bi bi-hdd-stack"></i> Xizmatlar</a></li>
+        <li><a href="#contact"><i class="bi bi-envelope"></i> Aloqa</a></li>
+      </ul>
+    </nav>
+    <div class="social-links">
+      <a href="#"><i class="bi bi-github"></i></a>
+      <a href="#"><i class="bi bi-linkedin"></i></a>
+      <a href="#"><i class="bi bi-telegram"></i></a>
+      <a href="#"><i class="bi bi-instagram"></i></a>
+    </div>
+  </div>
+</header>
+
+<div class="main-content">
+
+  <!-- Hero section -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="badge-light mb-3">Web dasturchi</span>
+          <h1 style="font-size: 52px; font-weight: 800;">Rajabboyev <span class="accent">Asilbek</span></h1>
+          <h3 class="mt-2">Frontend Dasturchi</h3>
+          <p class="lead mt-3">Men <span class="typed-text" id="typedRole"></span></p>
+          <p class="mt-3">IT Park tomonidan "Al-Xorazmiy vorislari" loyihasida 8 oy davomida zamonaviy veb-texnologiyalar (HTML, CSS, JavaScript) bo'yicha chuqur bilim va amaliy tajribaga egaman. Interaktiv va responsive veb-saytlarni yaratishga ixtisoslashgan.</p>
+          <div class="mt-4 d-flex gap-3 flex-wrap">
+            <a href="#portfolio" class="btn-primary">Loyihalarim</a>
+            <a href="#contact" class="btn-outline">Bog'lanish</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center" data-aos="fade-left">
+          <div class="profile-placeholder">
+            <i class="bi bi-person-circle"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-5 text-center" data-aos="zoom-in">
+          <div class="profile-placeholder profile-img-sm" style="width: 180px; height: 180px;">
+            <i class="bi bi-person-circle"></i>
+          </div>
+          <h3 class="mt-3">Rajabboyev Asilbek</h3>
+          <p class="text-secondary">Frontend Dasturchi | Al-Xorazmiy vorislari</p>
+          <div class="mt-3">
+            <p><i class="bi bi-envelope"></i> asilbek@example.com</p>
+            <p><i class="bi bi-telephone"></i> +998 (90) 123 45 67</p>
+            <p><i class="bi bi-geo-alt"></i> Toshkent, O‘zbekiston</p>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="mb-3"><span class="badge-light">Meni tanishing</span></div>
+          <h2 class="mb-4">Web texnologiyalar sohasida zamonaviy yechimlar yarataman</h2>
+          <p>IT Parkning "Al-Xorazmiy vorislari" loyihasi doirasida 8 oy davomida intensiv ta'lim oldim. Ushbu dastur mobaynida HTML5, CSS3, JavaScript, Bootstrap, va zamonaviy frontend texnologiyalarini o'zlashtirdim. Ham individual, ham jamoa bo'lib ishlash, real loyihalarda qatnashish tajribasiga egaman.</p>
+          <p>Har bir loyihaga kreativ yondashib, foydalanuvchi tajribasini birinchi o'ringa qo'yaman. Toza va semantik kod yozish, veb-saytlarni barcha qurilmalarda moslashuvchan qilish bo'yicha yuqori malakaga egaman.</p>
+          <div class="row text-center mt-5">
+            <div class="col-md-4"><div class="stat-number">20+</div><p>Loyiha bajarildi</p></div>
+            <div class="col-md-4"><div class="stat-number">8 oy</div><p>IT Park tajribasi</p></div>
+            <div class="col-md-4"><div class="stat-number">100%</div><p>Mijozlar e'tirozi</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume + Skills -->
+  <section id="resume">
+    <div class="container">
+      <div class="section-title"><h2>Rezyume</h2><p>IT Park "Al-Xorazmiy vorislari" loyihasi bitiruvchisi</p></div>
+      <div class="row gy-4">
+        <div class="col-md-6">
+          <h3><i class="bi bi-briefcase"></i> Loyiha va tajriba</h3>
+          <div class="bg-dark p-4 rounded-4 mb-4" style="background:#161616 !important">
+            <h4>Al-Xorazmiy vorislari | IT Park</h4>
+            <p class="text-secondary">2025 - Hozirgacha</p>
+            <ul><li>8 oylik intensiv dastur, 10+ real veb-loyihalar</li><li>HTML, CSS, JS, Bootstrap, responsive dizayn</li><li>GitHub orqali jamoa bilan ishlash</li></ul>
+          </div>
+          <div class="bg-dark p-4 rounded-4" style="background:#161616 !important">
+            <h4>Freelance Frontend Dasturchi</h4>
+            <p class="text-secondary">2024 - 2025</p>
+            <ul><li>Biznes va shaxsiy brendlar uchun veb-saytlar</li><li>Mijozlar bilan muloqot, loyihalarni oʻz vaqtida yetkazish</li></ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h3><i class="bi bi-mortarboard"></i> Ta'lim</h3>
+          <div class="bg-dark p-4 rounded-4 mb-4" style="background:#161616 !important">
+            <h4>Al-Xorazmiy vorislari | Frontend dasturlash</h4>
+            <p class="text-secondary">2025 - Hozirgacha</p>
+            <p>HTML, CSS, JavaScript, Bootstrap, Git, Figma bo‘yicha amaliy ko‘nikmalar.</p>
+          </div>
+          <h3><i class="bi bi-code-square"></i> Texnologiyalar</h3>
+          <div class="skill-item"><div class="d-flex justify-content-between"><span>HTML5 / CSS3</span><span>95%</span></div><div class="progress"><div class="progress-bar" style="width:95%"></div></div></div>
+          <div class="skill-item"><div class="d-flex justify-content-between"><span>JavaScript (ES6+)</span><span>85%</span></div><div class="progress"><div class="progress-bar" style="width:85%"></div></div></div>
+          <div class="skill-item"><div class="d-flex justify-content-between"><span>Bootstrap / Tailwind</span><span>90%</span></div><div class="progress"><div class="progress-bar" style="width:90%"></div></div></div>
+          <div class="skill-item"><div class="d-flex justify-content-between"><span>Git / GitHub</span><span>80%</span></div><div class="progress"><div class="progress-bar" style="width:80%"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION - Mavjud stylega moslashtirilgan -->
+<section class="project" id="project">
+    <p>PROJECTS</p>
+    <h1>Featured Work</h1>
+    <hr>
+    <div class="info-pro">
+        <p>A showcase of my recent projects demonstrating expertise in full-stack</p>
+        <p>development, modern frameworks, and creative problem-solving.</p>
+    </div>
+    <div class="projects-container">
+
+       
+ 
+
+        <!-- 10-loyiha: Number Guessing Game -->
+        <div class="project-card">
+            <img src="{B6FDD010-9864-4E7D-9140-00E40821D282}.png" alt="Game">
+            <h3>Number Guessing Game</h3>
+            <p>JavaScript yordamida tayyorlangan kichik sonni topish o'yini.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/numrand" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://numrand.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 11-loyiha: Login System -->
+        <div class="project-card">
+            <img src="{B6FDD010-9864-4E7D-9140-00E40821D282}.png" alt="Login">
+            <h3>Login System</h3>
+            <p>Js va html form yordamida login/parol tekshiruvi.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/login" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://loginaniqlovchi.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 12-loyiha: Calculator -->
+        <div class="project-card">
+            <img src="{9AFDFD14-83FE-4784-A504-9494776CCD86}.png" alt="Calculator">
+            <h3>Calculator</h3>
+            <p>JS yordamida tayyorlangan kalkulyator.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/kakulator" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://clculator63.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 14-loyiha: Family Tree -->
+        <div class="project-card">
+            <img src="{13C2EA62-33EE-427B-8DAE-B95FAC3A46A2}.png" alt="Family Tree">
+            <h3>Family Tree</h3>
+            <p>Shajara (family tree) loyihasi.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://familytree10.netlify.app" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://familytree10.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 15-loyiha: Reverse Text -->
+        <div class="project-card">
+            <img src="{1C4AFE12-4B97-4FCD-97AB-684F7AE3F9E5}.png" alt="Reverse Text">
+            <h3>Reverse Text</h3>
+            <p>Matnni teskari qilish dasturi.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/Teskari-qiluvchi" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://teskar1.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+        <!-- 17-loyiha: Name Parser -->
+        <div class="project-card">
+            <img src="ism.png" alt="Name Parser">
+            <h3>Name Parser</h3>
+            <p>Matnni ism, otasining ismi va familiyaga bo'lib beruvchi dastur.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/masato009/ismingizni-aniqlovchi-dastur" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 18-loyiha: Lamp Control -->
+        <div class="project-card">
+            <img src="{D81A8B76-D366-47CC-8145-06E65101D7D4}.png" alt="Lamp Control">
+            <h3>Lamp Control</h3>
+            <p>O'ng tomonni bossangiz lampa yonadi, chap tomonni bossangiz o'chadi.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/lamp" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://lamp63.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 19-loyiha: Age Calculator -->
+        <div class="project-card">
+            <img src="{70540607-683A-4369-8857-875CE03A794E}.png" alt="Age Calculator">
+            <h3>Age Calculator</h3>
+            <p>Tug'ilgan kuningiz va yoshingizni aniqlovchi dastur.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/tug-ilgan-kun" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://tugilgankun1.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 20-loyiha: Temperature Converter -->
+        <div class="project-card">
+            <img src="{0FF4FB72-BCE0-4C41-8705-4FDCB1D9BE21}.png" alt="Temperature Converter">
+            <h3>Temperature Converter</h3>
+            <p>Selsiydan Kelvin va Kelvindan Selsiyga o'tkazuvchi dastur.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/Gradus-o-lchovchi" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://gradus1.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 21-loyiha: Student Registration -->
+        <div class="project-card">
+            <img src="{43A00899-D0B0-4764-8571-31385100F387}.png" alt="Registration">
+            <h3>Student Registration</h3>
+            <p>O'quvchilarni o'quv kursiga ro'yxatga olish tizimi.</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/ro-yxat" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://royxatoluvchi.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+        <!-- 23-loyiha: Online Tasbeh -->
+        <div class="project-card">
+            <img src="{E7D47B5C-6F59-4526-962B-82A767EA570F}.png" alt="Tasbeh">
+            <h3>Online Tasbeh</h3>
+            <p>Onlayn tasbeh (zikr hisoblagich).</p>
+            <div class="skills">
+                <a href="#">HTML</a>
+                <a href="#">CSS</a>
+                <a href="#">Java Script</a>
+            </div>
+            <div class="btns">
+                <a href="https://github.com/rajabboyevasilbek63/Online-tasbex" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://onlinetasbex1.netlify.app" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-title"><h2>Xizmatlar</h2><p>Professional web xizmatlar</p></div>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up"><div class="service-card"><i class="bi bi-code-slash"></i><h4>Web Dasturlash</h4><p>HTML, CSS, JS bilan interaktiv va zamonaviy saytlar</p></div></div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100"><div class="service-card"><i class="bi bi-palette"></i><h4>UI/UX Dizayn</h4><p>Foydalanuvchi tajribasiga asoslangan interfeyslar</p></div></div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200"><div class="service-card"><i class="bi bi-phone"></i><h4>Responsive Dizayn</h4><p>Barcha qurilmalarda mukammal ko‘rinish</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title"><h2>Aloqa</h2><p>Loyihangizni muhokama qilish uchun yozing</p></div>
+      <div class="row gy-5">
+        <div class="col-md-5">
+          <div class="contact-item"><i class="bi bi-geo-alt-fill"></i><div><h5>Manzil</h5><p>Toshkent, O‘zbekiston</p></div></div>
+          <div class="contact-item"><i class="bi bi-telephone-fill"></i><div><h5>Telefon</h5><p>+998 (90) 123 45 67</p></div></div>
+          <div class="contact-item"><i class="bi bi-envelope-fill"></i><div><h5>Email</h5><p>asilbek@example.com</p></div></div>
+        </div>
+        <div class="col-md-7">
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6"><input type="text" class="form-control form-control-dark" placeholder="Ismingiz"></div>
+              <div class="col-md-6"><input type="email" class="form-control form-control-dark" placeholder="Email"></div>
+              <div class="col-12"><input type="text" class="form-control form-control-dark" placeholder="Mavzu"></div>
+              <div class="col-12"><textarea rows="5" class="form-control form-control-dark" placeholder="Xabar matni..."></textarea></div>
+              <div class="col-12"><button type="submit" class="btn-primary w-100">Xabar yuborish</button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>© <strong>Rajabboyev Asilbek</strong> | Barcha huquqlar himoyalangan</p>
+  <p class="small">IT Park | Al-Xorazmiy vorislari loyihasi doirasida yaratilgan</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+  AOS.init({ duration: 800, once: true });
+  new Typed('#typedRole', {
+    strings: ['Frontend Dasturchi', 'Web Developer', 'JavaScript Mutaxassisi', 'Responsive Dizayner'],
+    typeSpeed: 70, backSpeed: 40, loop: true
+  });
+  const menuBtn = document.getElementById('menuToggleBtn');
+  const sidebar = document.getElementById('sidebar');
+  if(menuBtn) menuBtn.addEventListener('click', () => sidebar.classList.toggle('active'));
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('.navmenu ul li a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const top = section.offsetTop - 120;
+      if (scrollY >= top) current = section.getAttribute('id');
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === `#${current}`) link.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
